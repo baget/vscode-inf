@@ -1,5 +1,7 @@
-# vscode-inf
-**Windows INF** File support for Visual Studio Code, Generated using [Yeoman (yo)](https://yeoman.io/) and vscode generator
+# INF File Syntax
+Syntax highlighting for INF files. Compatible with Visual Studio Code.
+
+Generated using [Yeoman (yo)](https://yeoman.io/) and vscode generator
 
 ### How to install
 1. Open Visual Studio Code
@@ -14,3 +16,6 @@
 ![GitHub](https://img.shields.io/github/license/baget/vscode-inf.svg?style=for-the-badge)
 
 [![Build Status](https://dev.azure.com/bagetx/vscode-inf/_apis/build/status/Build%20VSIX?branchName=master)](https://dev.azure.com/bagetx/vscode-inf/_build/latest?definitionId=5&branchName=master)
+
+### Trademarks
+Microsoft, Visual Studio, and Windows are trademarks of the Microsoft group of companies. This project is not affiliated with or endorsed by Microsoft.

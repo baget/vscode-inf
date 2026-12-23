@@ -7,17 +7,17 @@ trigger:
 - master
 
 pool:
-  vmImage: 'Ubuntu-16.04'
+  vmImage: 'ubuntu-latest'
 
 steps:
 - task: NodeTool@0 
   inputs:
-    versionSpec: '8.x'
+    versionSpec: '22.x'
 
 - script: npm install
   displayName: 'Install npm'
 
-- script: npm install -g vsce
+- script: npm install -g @vscode/vsce
   displayName: 'Install vsce'
 
 - script: npm install -g json
@@ -25,6 +25,7 @@ steps:
 
 - script: json -I -f package.json -e 'this.version="$(version)"'
   displayName: 'Update version'
+  condition: and(succeeded(), ne(variables['version'], ''))
 
 - script: vsce package
   displayName: 'Generate .vsix'

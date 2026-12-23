@@ -25,6 +25,7 @@ steps:
 
 - script: json -I -f package.json -e 'this.version="$(version)"'
   displayName: 'Update version'
+  condition: and(succeeded(), ne(variables['version'], ''))
 
 - script: vsce package
   displayName: 'Generate .vsix'

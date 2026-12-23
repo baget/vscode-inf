@@ -8,3 +8,4 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 - Initial release
 - Rename the extension to "INF File Syntax" and update the description and README to follow the Microsoft Trademark and Brand Guidelines
+- Correct the publisher ID to `bagetx`

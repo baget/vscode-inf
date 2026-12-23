@@ -2,11 +2,11 @@
     "name": "inf",
     "displayName": "INF File Syntax",
     "description": "Syntax highlighting for driver setup information (INF) files",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "publisher": "bagetx",
     "author": {
         "name": "baget"
-    },    
+    },
     "engines": {
         "vscode": "^1.32.0"
     },
@@ -17,17 +17,26 @@
         "files.associations": {
             "*.inf": "inf"
         },
-        "languages": [{
-            "id": "inf",
-            "aliases": ["inf", "inf"],
-            "extensions": [".inf"],
-            "configuration": "./language-configuration.json"
-        }],
-        "grammars": [{
-            "language": "inf",
-            "scopeName": "source.inf",
-            "path": "./syntaxes/inf.tmLanguage.json"
-        }]
+        "languages": [
+            {
+                "id": "inf",
+                "aliases": [
+                    "inf",
+                    "inf"
+                ],
+                "extensions": [
+                    ".inf"
+                ],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "inf",
+                "scopeName": "source.inf",
+                "path": "./syntaxes/inf.tmLanguage.json"
+            }
+        ]
     },
     "repository": {
         "type": "git",
